@@ -27,7 +27,7 @@ This information stays on your device. The only time content leaves the app is w
 
 ## Game Center
 
-The current build uses local simulated leaderboard and achievement data. No leaderboard or achievement data is transmitted to Apple Game Center in this build. If real Game Center is enabled in a future release, this policy will be updated before that release.
+Coin Shuffle uses Apple Game Center for the global leaderboard and achievements. When you sign in with Game Center, Apple authenticates your account and the app submits your score and unlocked achievements to Game Center. Your Game Center profile and gameplay data are handled by Apple under its privacy policies. The app does not transmit this information to our own servers.
 
 ## Purchases
 
