@@ -8,6 +8,7 @@ This repository hosts GitHub Pages privacy policies and support pages for apps p
 - Chartband privacy: `https://senn-apps.github.io/privacy/chartband/`
 - CertSentry privacy: `https://senn-apps.github.io/privacy/certsentry/`
 - Coin Shuffle privacy: `https://senn-apps.github.io/privacy/coin-shuffle/`
+- Coin Shuffle support: `https://senn-apps.github.io/privacy/coin-shuffle/support/`
 - FamDose privacy: `https://senn-apps.github.io/privacy/famdose/`
 - Terms of Use (shared by all apps): `https://senn-apps.github.io/privacy/terms/`
 - Future apps: `https://senn-apps.github.io/privacy/<app-name>/`
@@ -28,6 +29,8 @@ senn-privacy/
     index.md
   coin-shuffle/
     index.md
+    support/
+      index.md
   famdose/
     index.md
   terms/
