@@ -57,6 +57,6 @@ If this policy is updated, the new version will be posted on this page with a re
 ## Contact
 
 - App: Coin Shuffle
-- Bundle ID: `com.senn.eagleeye`
+- Bundle ID: `com.sennapps.coinshuffle`
 - Email: `sennprivacy@icloud.com`
 - Alternate contact: `privacy.sennapps@icloud.com`
