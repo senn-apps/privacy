@@ -65,6 +65,6 @@ If this policy is updated, the new version will be posted on this page with a re
 ## Contact
 
 - App: ElfDraw
-- Bundle ID: `com.elfdraw.app`
+- Bundle ID: `com.sennapps.elfdraw`
 - Email: `sennprivacy@icloud.com`
 - Alternate contact: `privacy.sennapps@icloud.com`
